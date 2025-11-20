@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Alchemist",
+  "description": "An infinite alchemy game powered by Gemini 2.5 Flash. Combine basic elements to create the universe.",
+  "requestFramePermissions": []
+}
